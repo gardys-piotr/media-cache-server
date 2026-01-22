@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    container_name: media-cache-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./cache:/app/cache
+    env_file:
+      - .env
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  db:
+    image: postgres:15
+    container_name: media-cache-db
+    environment:
+      POSTGRES_DB: media_cache
+      POSTGRES_USER: media
+      POSTGRES_PASSWORD: media
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  pgdata:
