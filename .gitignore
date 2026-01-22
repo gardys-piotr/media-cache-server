@@ -1,0 +1,14 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Cache and logs
+*.log
+.cache/
+cache/
+tmp/
+*.swp
+.env
+
+.vscode/

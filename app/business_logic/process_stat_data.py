@@ -14,7 +14,6 @@ logger = logging.getLogger(__name__)
 
 
 async def create_payloads() -> tuple[list[dict[str, Any]], datetime]:
-
     rows, end_time = await aggregate_unreported_stats()
     data = [
         {

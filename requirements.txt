@@ -1,8 +1,8 @@
 fastapi
 uvicorn
 httpx
-python - dotenv
-psycopg2 - binary
+python-dotenv
+psycopg2-binary
 m3u8
 aiofiles
 pydentic
